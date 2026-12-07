@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rhdh-mcp-eval
+  title: RHDH MCP Evaluation
+  description: Evaluation suite for Red Hat Developer Hub MCP capabilities.
+  annotations:
+    github.com/project-slug: redhat-developer/rhdh-mcp-eval
+    backstage.io/source-location: url:https://github.com/redhat-developer/rhdh-mcp-eval/
+spec:
+  type: test-tooling
+  lifecycle: production
+  owner: group:default/rhdh-ai
+  system: rhdh-engineering
